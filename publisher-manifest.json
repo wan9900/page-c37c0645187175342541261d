@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3a116ad0208f2f9b78b77ccc",
+  "owner": "wan9900",
+  "repo": "page-c37c0645187175342541261d",
+  "title": "OxygenProxy",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c37c0645187175342541261d",
+      "a": "OxygenProxy",
+      "b": "2027最新官网",
+      "entity": "OxygenProxy",
+      "brand": "OxygenProxy",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "722fa37cb3af4fef9a34bb2cc6832a9745c2f706272bfe98829934600d0501c7",
+      "content": {
+        "primary_entity": "OxygenProxy",
+        "keyword1": "OxygenProxy",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "OxygenProxy 提供适配主流系统的订阅配置方式，按你的设备选择对应客户端导入订阅即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "查好设备数量与流量需求，选定套餐后按客户端步骤导入订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，配置更省心",
+          "AI_DESCRIPTION": "，围绕订阅导入、套餐横向对比和设备数量规划实际使用路径，让你在 Windows、macOS、iOS、Android 与路由器等常见系统上完成配置。基础版每月 100GB、支持 3 台设备，旗舰版每月 300GB、支持 5 台设备并带 IPLC 专线，团队版每月 1000GB、支持 20 台设备，按年付分别约 ¥150/年、¥350/年、¥850/年，选择时结合日常流量与需要同时在线的设备台数即可。",
+          "AI_FEATURES_INTRO": "从套餐梯度、设备数量和订阅周期三个方面快速了解 OxygenProxy 的配置思路。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 支撑 3 台设备，适合手机加电脑的轻量日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 覆盖 5 台设备，带 IPLC 专线，适合游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 覆盖 20 台设备，含 VIP 高带宽节点与定制路由。",
+          "AI_FEATURE_TITLE_1": "入门流量选择",
+          "AI_FEATURE_TITLE_2": "均衡进阶选择",
+          "AI_FEATURE_TITLE_3": "多人团队选择",
+          "AI_GUIDE_INTRO": "先确定设备与流量需求，再按客户端说明导入订阅，三步完成上手。",
+          "AI_GUIDE_TITLE": "三步配置流程",
+          "AI_HERO_INTRO": "OxygenProxy 面向需要海外网络加速的用户，提供基础版、旗舰版和团队版三档套餐，覆盖每月 100GB 到 1000GB 流量与 3 到 20 台设备，按年付价格更划算，可按客户端文档导入订阅使用。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备加速",
+          "AI_HIGHLIGHT_1": "每月 100GB 到 1000GB 流量可选",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "按年付低至约 ¥150/年",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数量和线路品质上逐级提升，按实际用量选择更合适。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与需要同时在线的设备台数，在基础版、旗舰版和团队版中初步选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的流量额度、设备上限与线路类型，核对是否满足常用场景。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅信息，完成后即可按套餐额度正常使用。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "OxygenProxy 海外加速",
+          "AI_FAQ_ANSWER_1": "在用户中心复制订阅链接，粘贴到对应客户端订阅栏，更新即可加载节点列表，无需逐条手动添加。",
+          "AI_FAQ_ANSWER_2": "可以。基础版支持 3 台、旗舰版支持 5 台、团队版支持 20 台设备同时在线，按套餐上限使用即可。",
+          "AI_FAQ_ANSWER_3": "可以，旗舰版提供 IPLC 专线游戏加速优化，节点池针对延迟和稳定性做了调整，适合对网络质量有要求的用户。",
+          "AI_FAQ_ANSWER_4": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，按年付分别约合 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_5": "在套餐区域查看权益与流量，结合设备数量和月均用量选择，流量需求大或需要专线优化时优先考虑旗舰版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "OxygenProxy 订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_3": "OxygenProxy 适合游戏加速吗？",
+          "AI_FAQ_QUESTION_4": "不同套餐的流量和价格分别是多少？",
+          "AI_FAQ_QUESTION_5": "如何选择适合自己的 OxygenProxy 套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ljusd.cn",
+    "host": "ljusd.cn"
+  },
+  "file_hashes": {
+    "index.html": "6222ee20fe93335f185e768d02977696639182efaf6192ecfdd9d0ec61580d63",
+    "sitemap.xml": "97277778cb6511f143cc887e8361b10ba13df97f2563a281a22dc8bf34857e8a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "55298fdd153f44f6ae625443870cea30d917b7b1b0c89e6a04c730ab64520233",
+    "robots.txt": "1767affa76f74c2bcf1257f0408d9db8d3f476ab7eaa18aa3a112abae9c5d3d1",
+    "fb577cd3256fdb000b24d52d38b57de9.txt": "ff350e9f8bbf250d979fe0235572d11f7eba07b29c7893d54996d863b42f3f52"
+  },
+  "revision": "df2d3e89ee930848026caf2e9a4849b332038da736aca6729a324577067d7ebc"
+}
